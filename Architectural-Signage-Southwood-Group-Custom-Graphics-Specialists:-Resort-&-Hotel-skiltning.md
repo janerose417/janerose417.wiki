@@ -1,3 +1,5 @@
+![]( http://www.southwoodcorp.com/uploads/photo-gallery/sandals.jpg)
+
 **Resort & Hotel skiltning**
 
 Ifølge deres natur [resort og hotel](http://www.southwoodcorp.com/markets/playing-environments/resort-hotel-signage) egenskaber deler to fælles træk: 
